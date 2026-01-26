@@ -82,7 +82,7 @@
         <!-- Test Dependency Versions -->
         <grpc.contrib.version>0.8.1</grpc.contrib.version>
         <junit.jupiter.version>5.4.0</junit.jupiter.version>
-        <assertj.version>3.12.2</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <awaitility.version>3.1.6</awaitility.version>
         <mockito.version>2.27.0</mockito.version>
         <reactor.extra.version>3.1.9.RELEASE</reactor.extra.version>
